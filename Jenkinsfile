@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         IMAGE_NAME = "puneetb364/nginx-cicd-demo"
-        EC2_HOST   = "<YOUR_ELASTIC_IP>"
+        EC2_HOST   = "54.175.22.220"
     }
 
     stages {
